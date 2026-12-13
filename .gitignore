@@ -1,0 +1,13 @@
+# Compiled classes
+*.class
+bin/
+out/
+
+# Course handouts (not part of the submission)
+*.pdf
+*.zip
+
+# Editor files
+.vscode/
+.idea/
+*.iml
